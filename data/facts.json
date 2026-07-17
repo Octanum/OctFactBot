@@ -1,0 +1,257 @@
+[
+  {
+    "id": "fact-001",
+    "category": "Astronomy",
+    "fact": "The distance from Earth to the Moon is approximately 384,400 kilometers."
+  },
+  {
+    "id": "fact-002",
+    "category": "Astronomy",
+    "fact": "The Sun is about 93 million miles (150 million kilometers) from Earth."
+  },
+  {
+    "id": "fact-003",
+    "category": "Astronomy",
+    "fact": "Jupiter is the largest planet in our solar system, with a diameter of about 139,820 kilometers."
+  },
+  {
+    "id": "fact-004",
+    "category": "Astronomy",
+    "fact": "A light-year is approximately 9.46 trillion kilometers, the distance light travels in one year."
+  },
+  {
+    "id": "fact-005",
+    "category": "Astronomy",
+    "fact": "Mars is approximately 225 million kilometers from Earth at its closest approach."
+  },
+  {
+    "id": "fact-006",
+    "category": "Physics",
+    "fact": "The speed of light in a vacuum is approximately 299,792,458 meters per second."
+  },
+  {
+    "id": "fact-007",
+    "category": "Physics",
+    "fact": "Water freezes at 0 degrees Celsius (32 degrees Fahrenheit) at standard atmospheric pressure."
+  },
+  {
+    "id": "fact-008",
+    "category": "Physics",
+    "fact": "Water boils at 100 degrees Celsius (212 degrees Fahrenheit) at standard atmospheric pressure."
+  },
+  {
+    "id": "fact-009",
+    "category": "Physics",
+    "fact": "The acceleration due to gravity on Earth is approximately 9.81 meters per second squared."
+  },
+  {
+    "id": "fact-010",
+    "category": "Physics",
+    "fact": "Absolute zero is -273.15 degrees Celsius, the lowest possible temperature."
+  },
+  {
+    "id": "fact-011",
+    "category": "Geography",
+    "fact": "Mount Everest is the tallest mountain on Earth, rising 8,848.86 meters above sea level."
+  },
+  {
+    "id": "fact-012",
+    "category": "Geography",
+    "fact": "The Pacific Ocean is the largest ocean on Earth, covering approximately 63.8 million square miles."
+  },
+  {
+    "id": "fact-013",
+    "category": "Geography",
+    "fact": "The Amazon River is approximately 6,400 kilometers long, the second-longest river in the world."
+  },
+  {
+    "id": "fact-014",
+    "category": "Geography",
+    "fact": "The Sahara Desert is the largest hot desert in the world, covering about 9.2 million square kilometers."
+  },
+  {
+    "id": "fact-015",
+    "category": "Geography",
+    "fact": "Lake Baikal in Siberia is the deepest lake in the world, reaching a depth of 1,642 meters."
+  },
+  {
+    "id": "fact-016",
+    "category": "Biology",
+    "fact": "The human body has 206 bones in adulthood."
+  },
+  {
+    "id": "fact-017",
+    "category": "Biology",
+    "fact": "The blue whale is the largest animal ever known to have existed, reaching up to 30 meters in length."
+  },
+  {
+    "id": "fact-018",
+    "category": "Biology",
+    "fact": "DNA is a double helix structure that carries genetic information in all living organisms."
+  },
+  {
+    "id": "fact-019",
+    "category": "Biology",
+    "fact": "The human heart beats approximately 100,000 times per day."
+  },
+  {
+    "id": "fact-020",
+    "category": "Biology",
+    "fact": "There are about 37.2 trillion cells in the average human body."
+  },
+  {
+    "id": "fact-021",
+    "category": "History",
+    "fact": "The Great Wall of China is over 21,000 kilometers long and was built over several dynasties."
+  },
+  {
+    "id": "fact-022",
+    "category": "History",
+    "fact": "The first manned moon landing occurred on July 20, 1969, during NASA's Apollo 11 mission."
+  },
+  {
+    "id": "fact-023",
+    "category": "History",
+    "fact": "The ancient Egyptian pyramids at Giza were built around 2560 BCE."
+  },
+  {
+    "id": "fact-024",
+    "category": "History",
+    "fact": "The Roman Empire fell in 476 CE when the last emperor was deposed."
+  },
+  {
+    "id": "fact-025",
+    "category": "History",
+    "fact": "World War II lasted from 1939 to 1945 and involved over 30 countries."
+  },
+  {
+    "id": "fact-026",
+    "category": "Technology",
+    "fact": "The first programmable computer, the ENIAC, was completed in 1945 and weighed about 27 tons."
+  },
+  {
+    "id": "fact-027",
+    "category": "Technology",
+    "fact": "The World Wide Web was invented by Tim Berners-Lee in 1989."
+  },
+  {
+    "id": "fact-028",
+    "category": "Technology",
+    "fact": "The first iPhone was released by Apple in 2007."
+  },
+  {
+    "id": "fact-029",
+    "category": "Technology",
+    "fact": "The Apollo Guidance Computer had about 64 kilobytes of memory and ran at 0.043 MHz."
+  },
+  {
+    "id": "fact-030",
+    "category": "Technology",
+    "fact": "The first email was sent by Ray Tomlinson in 1971."
+  },
+  {
+    "id": "fact-031",
+    "category": "Chemistry",
+    "fact": "Water is composed of two hydrogen atoms and one oxygen atom (H2O)."
+  },
+  {
+    "id": "fact-032",
+    "category": "Chemistry",
+    "fact": "The periodic table has 118 confirmed elements as of 2024."
+  },
+  {
+    "id": "fact-033",
+    "category": "Chemistry",
+    "fact": "Gold is one of the least reactive chemical elements and does not tarnish."
+  },
+  {
+    "id": "fact-034",
+    "category": "Chemistry",
+    "fact": "Carbon is the basis of all known life and can form more compounds than any other element."
+  },
+  {
+    "id": "fact-035",
+    "category": "Chemistry",
+    "fact": "The pH scale ranges from 0 to 14, with 7 being neutral."
+  },
+  {
+    "id": "fact-036",
+    "category": "Mathematics",
+    "fact": "Pi (π) is approximately 3.14159 and represents the ratio of a circle's circumference to its diameter."
+  },
+  {
+    "id": "fact-037",
+    "category": "Mathematics",
+    "fact": "The Fibonacci sequence starts with 0 and 1, and each subsequent number is the sum of the two preceding ones."
+  },
+  {
+    "id": "fact-038",
+    "category": "Mathematics",
+    "fact": "The number zero was first used as a placeholder in ancient Babylonian mathematics around 300 BCE."
+  },
+  {
+    "id": "fact-039",
+    "category": "Mathematics",
+    "fact": "A prime number is a number greater than 1 that has no positive divisors other than 1 and itself."
+  },
+  {
+    "id": "fact-040",
+    "category": "Mathematics",
+    "fact": "Euler's formula, e^(iπ) + 1 = 0, is considered one of the most beautiful equations in mathematics."
+  },
+  {
+    "id": "fact-041",
+    "category": "Earth Science",
+    "fact": "The Earth's core is about 5,700 degrees Celsius, roughly the temperature of the surface of the Sun."
+  },
+  {
+    "id": "fact-042",
+    "category": "Earth Science",
+    "fact": "The atmosphere is composed of approximately 78% nitrogen and 21% oxygen."
+  },
+  {
+    "id": "fact-043",
+    "category": "Earth Science",
+    "fact": "The deepest point in the ocean is the Mariana Trench's Challenger Deep, at about 11,034 meters."
+  },
+  {
+    "id": "fact-044",
+    "category": "Earth Science",
+    "fact": "Earth's rotation is gradually slowing at a rate of about 1.7 milliseconds per century."
+  },
+  {
+    "id": "fact-045",
+    "category": "Earth Science",
+    "fact": "The ozone layer in the stratosphere absorbs about 98% of the Sun's harmful ultraviolet radiation."
+  },
+  {
+    "id": "fact-046",
+    "category": "Human Body",
+    "fact": "The human brain contains approximately 86 billion neurons."
+  },
+  {
+    "id": "fact-047",
+    "category": "Human Body",
+    "fact": "Human blood makes up about 7% of the body's weight."
+  },
+  {
+    "id": "fact-048",
+    "category": "Human Body",
+    "fact": "The human nose can detect over 1 trillion different scents."
+  },
+  {
+    "id": "fact-049",
+    "category": "Human Body",
+    "fact": "The average adult human has about 5 liters of blood."
+  },
+  {
+    "id": "fact-050",
+    "category": "Human Body",
+    "fact": "The human eye can distinguish approximately 10 million different colors."
+  },
+  {
+    "id": "fact-051",
+    "category": "History",
+    "fact": "Alan Turing was born on June 23, 1912."
+  }
+]

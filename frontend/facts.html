@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OctFactBot - Facts</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="/" class="nav-logo">OctFactBot</a>
+            <a href="/" class="nav-link">Chat</a>
+            <a href="/facts" class="nav-link active">Facts</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="facts-header">
+            <h1>Fact Database</h1>
+            <p>All facts available to OctFactBot. Click a citation link in chat to scroll directly to a fact.</p>
+        </div>
+        <div id="facts-list">
+            <p style="color: var(--text-secondary);">Loading facts...</p>
+        </div>
+    </div>
+
+    <script>
+        async function loadFacts() {
+            try {
+                const response = await fetch('/api/facts');
+                const facts = await response.json();
+
+                // Group facts by category
+                const grouped = {};
+                for (const fact of facts) {
+                    if (!grouped[fact.category]) {
+                        grouped[fact.category] = [];
+                    }
+                    grouped[fact.category].push(fact);
+                }
+
+                const container = document.getElementById('facts-list');
+                container.innerHTML = '';
+
+                for (const [category, categoryFacts] of Object.entries(grouped)) {
+                    const groupDiv = document.createElement('div');
+                    groupDiv.className = 'category-group';
+
+                    const title = document.createElement('h2');
+                    title.className = 'category-title';
+                    title.textContent = category;
+                    groupDiv.appendChild(title);
+
+                    for (const fact of categoryFacts) {
+                        const card = document.createElement('div');
+                        card.className = 'fact-card';
+                        card.id = fact.id;
+
+                        const idSpan = document.createElement('div');
+                        idSpan.className = 'fact-id';
+                        idSpan.textContent = fact.id;
+                        card.appendChild(idSpan);
+
+                        const catSpan = document.createElement('div');
+                        catSpan.className = 'fact-category';
+                        catSpan.textContent = fact.category;
+                        card.appendChild(catSpan);
+
+                        const textP = document.createElement('p');
+                        textP.className = 'fact-text';
+                        textP.textContent = fact.fact;
+                        card.appendChild(textP);
+
+                        groupDiv.appendChild(card);
+                    }
+
+                    container.appendChild(groupDiv);
+                }
+
+                // Auto-scroll to the fact if URL has a hash
+                if (window.location.hash) {
+                    setTimeout(() => {
+                        const target = document.getElementById(window.location.hash.substring(1));
+                        if (target) {
+                            target.classList.add('highlight');
+                            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }
+                    }, 300);
+                }
+            } catch (error) {
+                document.getElementById('facts-list').innerHTML =
+                    '<p style="color: var(--danger);">Failed to load facts. Make sure the server is running.</p>';
+            }
+        }
+
+        loadFacts();
+    </script>
+</body>
+</html>
